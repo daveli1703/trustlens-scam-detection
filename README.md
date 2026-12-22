@@ -17,6 +17,7 @@ These tests do not show that TrustLens works in real life. Do not use them to de
 |---|---|---|---|
 | 50 fictional pairs | Phrase list | 22 of 50 (44%) | 5 of 50 (10%) |
 | 50 fictional pairs | Classifier trained on the other pairs | 35 of 50 (70%) | 10 of 50 (20%) |
+| 50 fictional pairs | Same classifier, cutoff chosen to limit false alarms | 25 of 50 (50%) | 5 of 50 (10%) |
 | Public SMS data | Classifier | 501 of 530 (95%) | 115 of 1,270 (9%) |
 | 50 fictional pairs | Classifier trained on public SMS data | 40 of 50 (80%) | 39 of 50 (78%) |
 
