@@ -1,0 +1,8 @@
+# Contains personal details: never upload
+Real SMS Data/
+*DO_NOT_SUBMIT*
+
+# Not part of the project
+.github/
+.ipynb_checkpoints/
+~$*

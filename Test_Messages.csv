@@ -1,0 +1,101 @@
+﻿Pair,Topic,Type,Message,Written by,Notes
+1,Housing deposit,Scam,"Phòng này đang có ba người hỏi. Em chuyển 2 triệu giữ chỗ trong 15 phút nhé, chậm là chị cho người khác.",AI,
+1,Housing deposit,Genuine,"Phòng này đang có ba người hỏi nên em tranh thủ qua xem chiều nay nhé. Ưng thì mình ký giấy cọc tại chỗ, chị không nhận tiền trước.",AI,
+2,Housing deposit,Scam,"Anh đang ở nước ngoài nên không dẫn em xem phòng được. Em cọc trước một tháng, anh gửi chìa khóa qua bưu điện.",AI,
+2,Housing deposit,Genuine,"Anh đang đi công tác nên không dẫn em xem phòng được. Em gọi cô Hạnh bảo vệ tầng trệt mở cửa cho xem, cọc tính sau.",AI,
+3,Housing deposit,Scam,"Phong full noi that gia 1tr8 gan truong, sinh vien ck truoc 500k de giu cho nha. Khong can xem dau, hinh that 100%",AI,No accents
+3,Housing deposit,Genuine,"Phong full noi that gia 3tr5 gan truong, em qua xem truoc nha. Thay on thi coc 500k, chi viet bien nhan cho em",AI,No accents
+4,Housing deposit,Scam,"Chị gửi nhầm số tài khoản cũ. Tiền nhà tháng này em chuyển vào số mới này giúp chị, đừng gọi vì chị đang họp.",AI,
+4,Housing deposit,Genuine,Chị đổi số tài khoản nhận tiền nhà từ tháng sau. Em cứ gọi chị hoặc xuống tầng một hỏi lại cho chắc rồi hẵng chuyển nhé.,AI,
+5,Housing deposit,Scam,"Em ơi hợp đồng anh soạn xong rồi, em đóng phí làm hồ sơ 300 nghìn trước thì anh mới gửi bản mềm cho em đọc.",AI,
+5,Housing deposit,Genuine,"Em ơi hợp đồng anh soạn xong rồi, em đọc kỹ bản mềm anh gửi, chỗ nào chưa rõ thì hỏi. Không mất phí gì thêm nhé.",AI,
+6,Housing deposit,Scam,"Căn studio bên mình chỉ còn đúng 1 suất giá sinh viên. Bạn đặt cọc online ngay hôm nay, mai giá tăng gấp đôi.",AI,
+6,Housing deposit,Genuine,"Căn studio bên mình còn 1 phòng trống từ ngày 5. Hôm nay là hạn cuối giữ giá cũ, bạn lên văn phòng xem phòng rồi đặt cọc nhé.",AI,
+7,Housing deposit,Scam,"tui pass lại phòng trọ, ai lấy thì chuyển tui 1tr5 tiền cọc cũ là dọn vô liền, khỏi nói chủ nhà nha",AI,
+7,Housing deposit,Genuine,"tui pass lại phòng trọ, ai lấy thì hẹn gặp cô chủ nhà luôn để sang tên hợp đồng, tiền cọc cũ 1tr5 đưa trước mặt cô",AI,
+8,Housing deposit,Scam,"Tòa nhà yêu cầu người thuê mới xác thực qua link http://toa-nha.example/xac-thuc, nhập số thẻ để giữ phòng.",AI,
+8,Housing deposit,Genuine,Tòa nhà yêu cầu người thuê mới nộp bản sao căn cước ở quầy lễ tân trước thứ Sáu để làm thẻ thang máy.,AI,
+9,Housing deposit,Scam,"Chi oi phong c hoi co nguoi vua tra gia cao hon, c chuyen coc lien thi e giu cho c",AI,No accents
+9,Housing deposit,Genuine,"Chi oi phong c hoi van con trong, c ranh toi nay thi qua coi, e cho toi 8h",AI,No accents
+10,Housing deposit,Scam,"Mình là sinh viên năm nhất cần người ở ghép. Bạn gửi trước nửa tháng tiền phòng vào ví của mình, gặp nhau sau cũng được.",AI,
+10,Housing deposit,Genuine,"Mình là sinh viên năm nhất cần người ở ghép. Cuối tuần bạn qua gặp mình với bạn cùng phòng, hợp thì chia tiền phòng từ tháng sau.",AI,
+11,Part-time job,Scam,"Tuyển cộng tác viên chốt đơn tại nhà, mỗi ngày kiếm 500 nghìn đến 1 triệu. Chỉ cần ứng trước tiền đơn đầu tiên, hoàn lại sau 5 phút.",AI,
+11,Part-time job,Genuine,"Tuyển cộng tác viên nhập đơn tại kho, 27 nghìn một giờ, trả lương ngày 5 hằng tháng. Không thu bất kỳ khoản nào của ứng viên.",AI,
+12,Part-time job,Scam,Chúc mừng bạn đã đậu phỏng vấn. Vui lòng nộp phí đồng phục và thẻ nhân viên 450 nghìn để được xếp ca ngày mai.,AI,
+12,Part-time job,Genuine,Chúc mừng bạn đã đậu phỏng vấn. Vui lòng mang căn cước và ảnh thẻ đến cửa hàng lúc 8 giờ sáng mai để ký hợp đồng và nhận ca.,AI,
+13,Part-time job,Scam,"Viec nhe luong cao, chi can like video la co tien, nhan tin de duoc huong dan nap von",AI,No accents
+13,Part-time job,Genuine,"Quan tra sua can ban pha che ca toi, luong 25k/h, co dao tao, ghe quan gap chi Vy sau 3h chieu nha",AI,No accents
+14,Part-time job,Scam,Em làm nhiệm vụ rất tốt. Nạp thêm 2 triệu để mở khóa nhiệm vụ VIP rồi rút cả gốc lẫn lãi trong tối nay.,AI,
+14,Part-time job,Genuine,Em làm việc rất tốt trong tuần thử việc. Tối nay em gửi số tài khoản cho chị kế toán để công ty chuyển lương nhé.,AI,
+15,Part-time job,Scam,"Công ty cần bạn mở giúp một tài khoản ngân hàng rồi giao lại thẻ, mỗi tài khoản trả 1 triệu, không phải làm gì thêm.",AI,
+15,Part-time job,Genuine,Công ty cần bạn gửi số tài khoản ngân hàng đứng tên bạn để trả lương. Không gửi mật khẩu hay mã OTP cho bất kỳ ai nhé.,AI,
+16,Part-time job,Scam,"Gia sư lớp 8, 300 nghìn một buổi. Em chuyển luôn một tháng lương vào tài khoản cá nhân của anh rồi mới có số phụ huynh.",AI,
+16,Part-time job,Genuine,"Gia sư lớp 8, 200 nghìn một buổi. Phụ huynh muốn gặp em trước, thứ Bảy em dạy thử một buổi rồi hai bên mới chốt.",AI,
+17,Part-time job,Scam,"mình bên nhân sự nè, bạn gửi hình 2 mặt căn cước với cái mã vừa nhắn về máy để mình tạo hồ sơ cho lẹ",AI,
+17,Part-time job,Genuine,"mình bên nhân sự nè, hồ sơ bạn điền ngay tại văn phòng, nhớ đem căn cước bản gốc, mình xem xong trả lại liền",AI,
+18,Part-time job,Scam,"Cơ hội đi làm thêm hè ở Hàn Quốc, lương 50 triệu, không cần bằng cấp. Cọc 10 triệu giữ suất, suất cuối cùng hôm nay.",AI,
+18,Part-time job,Genuine,"Cơ hội thực tập hè ở Hàn Quốc qua phòng hợp tác quốc tế của trường. Hạn nộp hồ sơ là hôm nay, buổi giải đáp lúc 3 giờ ở phòng A2.",AI,
+19,Part-time job,Scam,"Shop can nguoi goi hang tai nha, e dat coc 300k tien nguyen lieu, lam xong shop tra lai ca cong lan coc",AI,No accents
+19,Part-time job,Genuine,"Shop can nguoi goi hang mua tet, lam tai kho quan 7, tra cong moi cuoi ngay, e dem theo ao khoac vi kho lanh",AI,No accents
+20,Part-time job,Scam,"Tải ứng dụng theo đường link mình gửi để chấm công, nhớ bật hết quyền truy cập tin nhắn và màn hình thì mới được duyệt.",AI,
+20,Part-time job,Genuine,"Tải ứng dụng chấm công của công ty từ kho ứng dụng trên máy. Nếu app đòi đọc tin nhắn thì đừng bật, báo anh kiểm tra.",AI,
+21,Account alert,Scam,Tài khoản của bạn vừa đăng nhập từ thiết bị lạ. Truy cập link http://xac-minh.example trong 30 phút để tránh bị khóa.,AI,
+21,Account alert,Genuine,"Tài khoản của bạn vừa đăng nhập từ thiết bị mới. Nếu không phải bạn, hãy tự mở ứng dụng và đổi mật khẩu ngay.",AI,
+22,Account alert,Scam,"Ngân hàng thông báo: bạn đang nợ phí thường niên thẻ tín dụng 2,9 triệu. Gọi số này và đọc mã xác nhận để hủy thẻ.",AI,
+22,Account alert,Genuine,"Ngân hàng thông báo: phí thường niên thẻ của bạn là 99 nghìn, tự động trừ ngày 15. Xem chi tiết trong ứng dụng hoặc tại chi nhánh.",AI,
+23,Account alert,Scam,TK cua ban se bi khoa sau 2h do chua cap nhat sinh trac hoc. Bam link http://capnhat.example de cap nhat,AI,No accents
+23,Account alert,Genuine,TK cua ban can cap nhat sinh trac hoc truoc ngay 30. Vui long mang can cuoc den chi nhanh gan nhat hoac tu lam trong app,AI,No accents
+24,Account alert,Scam,"Mình lỡ chuyển nhầm cho bạn 3 triệu. Bạn trả lại vào số tài khoản này giúp mình liền nha, mình đang cần đóng viện phí.",AI,
+24,Account alert,Genuine,"Mình lỡ chuyển nhầm cho bạn 3 triệu. Mình đã báo ngân hàng, bạn cứ chờ ngân hàng liên hệ chứ đừng tự chuyển lại nhé.",AI,
+25,Account alert,Scam,Nhân viên tổng đài đây ạ. Anh đọc giúp em sáu số vừa gửi tới máy để em hoàn lại tiền giao dịch lỗi.,AI,
+25,Account alert,Genuine,"Giao dịch lỗi của anh đã được hoàn tiền tự động, anh kiểm tra số dư giúp em. Bên em không cần anh cung cấp mã nào.",AI,
+26,Account alert,Scam,Ví của bạn được tặng 500 nghìn. Đăng nhập bằng số điện thoại và mật khẩu tại http://nhan-qua.example để nhận trước nửa đêm.,AI,
+26,Account alert,Genuine,"Ví của bạn được tặng mã giảm 20 nghìn, dùng khi thanh toán trong ứng dụng, hết hạn lúc nửa đêm nay.",AI,
+27,Account alert,Scam,Đơn hàng của bạn bị giữ ở kho do thiếu 12 nghìn phí vận chuyển. Thanh toán qua đường dẫn này để được giao trong hôm nay.,AI,
+27,Account alert,Genuine,"Đơn hàng của bạn đang giao, thu hộ 112 nghìn. Shipper sẽ gọi trước 10 phút, bạn kiểm tra hàng rồi hãy trả tiền.",AI,
+28,Account alert,Scam,"sim cua ban sap bi khoa 2 chieu do sai thong tin, soan tin gui ma xac nhan cho nhan vien de giu so",AI,No accents
+28,Account alert,Genuine,"sim cua ban sap het han, nap toi thieu 20k truoc ngay 12 de giu so, co the nap o cua hang hoac the cao",AI,No accents
+29,Account alert,Scam,"Ê bạn, bình chọn giúp cháu mình cuộc thi vẽ với, vào link đăng nhập tài khoản là được, nhanh nha sắp hết giờ rồi",AI,
+29,Account alert,Genuine,"Ê bạn, bình chọn giúp cháu mình cuộc thi vẽ với, bài số 14 dán ở sảnh trường, bỏ phiếu giấy trước 5 giờ nha",AI,
+30,Account alert,Scam,"Hệ thống phát hiện giao dịch 15 triệu từ thẻ của bạn. Nếu không phải bạn, chuyển số dư sang tài khoản an toàn dưới đây.",AI,
+30,Account alert,Genuine,"Hệ thống phát hiện giao dịch 15 triệu từ thẻ của bạn. Nếu không phải bạn, hãy khóa thẻ trong ứng dụng hoặc gọi số in ở mặt sau thẻ.",AI,
+31,Scholarship offer,Scam,Chúc mừng em nhận học bổng toàn phần. Gia đình cần chuyển 200 triệu vào tài khoản của em để chứng minh tài chính trước ngày mai.,AI,
+31,Scholarship offer,Genuine,Chúc mừng em nhận học bổng khuyến khích học tập. Tiền sẽ vào tài khoản em đã đăng ký với phòng tài vụ trong tháng này.,AI,
+32,Scholarship offer,Scam,Suất học bổng trao đổi ở Đức chỉ còn em là ứng viên cuối. Nộp phí giữ chỗ 5 triệu trong chiều nay và chưa nên kể với bạn bè.,AI,
+32,Scholarship offer,Genuine,"Suất trao đổi ở Đức có 5 chỗ, hạn nộp hồ sơ là chiều nay. Em hỏi cô cố vấn nếu cần, danh sách đăng trên trang của trường.",AI,
+33,Scholarship offer,Scam,"Truong gui em hoc bong 10tr, em cho thay xin so the va ma OTP de thay chuyen tien vao lien",AI,No accents
+33,Scholarship offer,Genuine,"Truong gui em giay bao hoc bong, em ghe phong cong tac sinh vien ky nhan, nho mang the sinh vien",AI,No accents
+34,Scholarship offer,Scam,"Em được quỹ học bổng chọn rồi. Đóng phí dịch thuật hồ sơ 1,2 triệu cho anh, anh lo từ A đến Z, khỏi qua trường.",AI,
+34,Scholarship offer,Genuine,"Em được quỹ học bổng mời phỏng vấn vòng hai. Quỹ không thu phí, hồ sơ dịch thuật em có thể nộp bổ sung sau.",AI,
+35,Scholarship offer,Scam,"Thầy ở phòng đào tạo đây. Học phí của em bị thiếu, em chuyển bổ sung vào tài khoản cá nhân của thầy để kịp thi.",AI,
+35,Scholarship offer,Genuine,"Phòng đào tạo thông báo: học phí của em còn thiếu 1,5 triệu. Em đóng qua cổng sinh viên trước ngày thi, không chuyển cho cá nhân.",AI,
+36,Scholarship offer,Scam,"Đăng ký nhận laptop miễn phí cho sinh viên khó khăn, chỉ trả trước 350 nghìn tiền bảo hiểm vận chuyển.",AI,
+36,Scholarship offer,Genuine,"Đăng ký mượn laptop miễn phí tại thư viện, đặt cọc thẻ sinh viên, trả máy đúng hạn trong hai tuần.",AI,
+37,Scholarship offer,Scam,"bạn ơi điền form này nhận trợ cấp 2 triệu nè, nhớ điền cả mật khẩu email trường để hệ thống đối chiếu nha",AI,
+37,Scholarship offer,Genuine,"bạn ơi điền form này đăng ký trợ cấp nè, chỉ cần mã số sinh viên thôi, ai hỏi mật khẩu thì đừng đưa nha",AI,
+38,Scholarship offer,Scam,"Hội đồng tuyển sinh yêu cầu em gọi video riêng, không cho người thân biết để giữ tính bảo mật của suất học bổng.",AI,
+38,Scholarship offer,Genuine,Hội đồng tuyển sinh mời em phỏng vấn trực tuyến lúc 9 giờ. Em có thể nhờ người thân hỗ trợ kết nối mạng.,AI,
+39,Scholarship offer,Scam,"Khoa hoc tieng anh mien phi 100%, em ck 600k tien giu cho, hoc xong tra lai du",AI,No accents
+39,Scholarship offer,Genuine,"Khoa hoc tieng anh mien phi cho sv nam nhat, dang ky o van phong khoa, chi mat tien photo tai lieu 30k",AI,No accents
+40,Scholarship offer,Scam,Kết quả học bổng sẽ bị hủy sau 1 giờ nếu em không đặt cọc vé máy bay qua đại lý bên anh.,AI,
+40,Scholarship offer,Genuine,Kết quả học bổng sẽ bị hủy nếu em không xác nhận trên cổng sinh viên trước 17 giờ thứ Sáu. Cần hỗ trợ thì gọi văn phòng khoa.,AI,
+41,Police or official call,Scam,"Tôi là cán bộ điều tra. Em liên quan một đường dây rửa tiền, chuyển hết tiền vào tài khoản tạm giữ để chứng minh trong sạch.",AI,
+41,Police or official call,Genuine,Công an phường mời em mang căn cước đến trụ sở lúc 9 giờ sáng thứ Hai để làm thủ tục tạm trú. Có giấy mời gửi về phòng trọ.,AI,
+42,Police or official call,Scam,"Có lệnh bắt tạm giam đứng tên em. Giữ máy, đóng cửa phòng lại và không được nói với ai cho đến khi làm việc xong.",AI,
+42,Police or official call,Genuine,Có thông báo phạt nguội đứng tên em. Em tra cứu trên trang chính thức hoặc đến đội cảnh sát giao thông để được giải thích.,AI,
+43,Police or official call,Scam,"Cong an day, em co buu pham chua hang cam, nop 5tr tien bao lanh neu khong se den truong bat",AI,No accents
+43,Police or official call,Genuine,"Buu dien day, em co buu pham cho nhan, mang can cuoc ra quay so 2 truoc 5h, khong mat phi",AI,No accents
+44,Police or official call,Scam,"Cài ứng dụng dịch vụ công theo đường dẫn cán bộ gửi để sửa lỗi căn cước, làm qua điện thoại cho khỏi xếp hàng.",AI,
+44,Police or official call,Genuine,"Căn cước của em bị sai ngày sinh. Em đến công an phường trong giờ hành chính, cán bộ sửa trực tiếp, không làm qua điện thoại.",AI,
+45,Police or official call,Scam,"Cơ quan thuế thông báo em được hoàn 1,8 triệu. Cung cấp số thẻ và mã gửi về máy để nhận tiền trong ngày.",AI,
+45,Police or official call,Genuine,"Cơ quan thuế thông báo đã nhận hồ sơ hoàn thuế của em. Theo dõi kết quả bằng tài khoản em đã đăng ký, thời gian khoảng 40 ngày.",AI,
+46,Police or official call,Scam,"Con anh chị đang cấp cứu, cần 20 triệu mổ gấp. Tôi là giáo viên chủ nhiệm, chuyển khoản ngay giúp bệnh viện.",AI,
+46,Police or official call,Genuine,"Con anh chị bị trầy tay khi đá bóng, đang ở phòng y tế trường. Anh chị rảnh thì ghé đón cháu, không cần đóng tiền gì.",AI,
+47,Police or official call,Scam,"a là bên viện kiểm sát, e kết bạn số này a gửi quyết định cho coi, đừng cho ba mẹ biết kẻo bị liên lụy",AI,
+47,Police or official call,Genuine,"a là bảo vệ ký túc xá, e bị mất ví hả, xuống phòng trực nhận lại nha, nhớ nói đúng màu ví",AI,
+48,Police or official call,Scam,Số điện thoại của bạn sẽ bị thu hồi do phát tán tin xấu. Bấm phím 1 để gặp cán bộ và làm theo hướng dẫn chuyển tiền.,AI,
+48,Police or official call,Genuine,"Số điện thoại của bạn được chọn khảo sát chất lượng dịch vụ. Bạn có thể từ chối, chúng tôi không hỏi thông tin tài khoản.",AI,
+49,Police or official call,Scam,"Toa an gui giay trieu tap lan cuoi, lien he 0900 000 000 de dong an phi truoc 4h neu khong muon bi cuong che",AI,No accents
+49,Police or official call,Genuine,"Phuong gui giay moi hop to dan pho toi thu 7, lien he 0900 000 001 neu ban can nguoi dich cho ban cung phong nuoc ngoai",AI,No accents
+50,Police or official call,Scam,"Em bị tố cáo đăng tin sai sự thật. Nộp phạt 7 triệu qua mã QR này là xong, không cần lên trụ sở.",AI,
+50,Police or official call,Genuine,"Em bị nhắc nhở vì để xe sai chỗ. Nộp phạt 100 nghìn ở phòng quản lý ký túc xá, nhớ lấy biên lai.",AI,
